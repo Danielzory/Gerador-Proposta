@@ -1,0 +1,10 @@
+.previewContainer {
+  flex: 2;
+  height: 90vh;
+}
+
+.viewer {
+  width: 100%;
+  height: 100%;
+  border: 1px solid #ccc;
+}
